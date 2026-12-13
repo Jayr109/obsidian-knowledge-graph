@@ -2,7 +2,7 @@
 title: "Dark Cinematic House Music"
 type: topic
 tags: [music, house, techno, ambient, melodic-house, curation]
-sources: [2026-04-09-claude-ai-export]
+sources: [2026-04-09-ai-chat-export]
 domain: culture
 updated: 2026-04-09
 ---
@@ -63,4 +63,4 @@ Representative tracks:
 Available on Apple Music and Spotify. Afterlife label releases are a reliable pipeline for new material in this space.
 
 ## See Also
-- [[2026-04-09 Claude AI Export]]
+- [[2026-04-09 AI Chat Export]]

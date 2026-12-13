@@ -16,7 +16,6 @@
 # ── Scratch ───────────────────────────────────────────────────────
 *UsersjayraDownloads*
 exam3_aid.tex
-**/.claude/settings.local.json
 
 # ── OS ────────────────────────────────────────────────────────────
 Thumbs.db
@@ -24,8 +23,6 @@ desktop.ini
 .DS_Store
 
 # Local agent/editor tooling
-.claude/
-**/.claude/
 
 # Scratch workspaces at the repo root: study guides, homework drafts, rendered
 # PDFs/PNGs and a bundled TeX toolchain. Never part of the knowledge base.

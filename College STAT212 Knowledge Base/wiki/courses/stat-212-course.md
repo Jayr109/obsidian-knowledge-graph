@@ -23,7 +23,7 @@ STAT 212 is a college mathematical-statistics course focused on **regression, AN
 
 - **Software:** R (`lm`, `summary`, `confint`, `predict`, `cor.test`, `qqnorm`, `density`).
 - **Textbook:** referenced for correlation (§4.5.2) and prediction (pp. 441–442).
-- **Homework:** derivations must be **handwritten** with a side-justification tag on every step (see the knowledge base `CLAUDE.md` Derivation Format and the [[Rules of Expectation and Variance]]).
+- **Homework:** derivations must be **handwritten** with a side-justification tag on every step (see the knowledge base `AGENTS.md` Derivation Format and the [[Rules of Expectation and Variance]]).
 
 ## Ingested Sources
 

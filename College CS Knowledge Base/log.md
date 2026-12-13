@@ -153,7 +153,7 @@ Lecture 9 motivated buffer overflow with a worm list; Lecture 11 details the sam
 
 ### A page split along a real seam
 
-[[Notable Worms]] came out at **1,977 words**, the largest page in the KB and well past the ~700-word guidance in `CLAUDE.md`. Rather than leave it (as previous audits did for RSA and Block Cipher Modes), the **search worms** section was split to [[Search Worms]] — a genuinely distinct propagation model with its own defence story, where the countermeasure is a *search engine* refusing to answer. Notable Worms is now 1,619 words and remains a chronology, which reads better whole.
+[[Notable Worms]] came out at **1,977 words**, the largest page in the KB and well past the ~700-word guidance in `AGENTS.md`. Rather than leave it (as previous audits did for RSA and Block Cipher Modes), the **search worms** section was split to [[Search Worms]] — a genuinely distinct propagation model with its own defence story, where the countermeasure is a *search engine* refusing to answer. Notable Worms is now 1,619 words and remains a chronology, which reads better whole.
 
 ### Extraction
 
@@ -301,7 +301,7 @@ Nine of the 23 blockquote leads in the new pages carry a *derived* marker; the o
 
 - **`sources:` hygiene held.** 13 pages cite the Lecture 8 slug (all received content); 5 link to the new pages **without** citing it ([[Operating System Security]], [[Halting Problem]], [[Decidability and Undecidability]], [[Security Design Principles]], and the source page itself). This is the defect made on five consecutive 465 ingests and **not made on the last two**.
 - **No unescaped alias pipes** in any table row across the eight new pages.
-- **Page sizes:** 494-866 words. Three sit above the ~700-word guidance in `CLAUDE.md` ([[Bell-LaPadula Model]] 866, [[Chinese Wall Model]] 842, [[Biba Integrity Model]] 807) and were left whole — each is one model with one set of rules, and splitting a model's two rules onto separate pages would cost more than the length does.
+- **Page sizes:** 494-866 words. Three sit above the ~700-word guidance in `AGENTS.md` ([[Bell-LaPadula Model]] 866, [[Chinese Wall Model]] 842, [[Biba Integrity Model]] 807) and were left whole — each is one model with one set of rules, and splitting a model's two rules onto separate pages would cost more than the length does.
 - **Index count recomputed from disk, not incremented.** It had claimed 436 while its own breakdown summed to 415 and the real figure was 427.
 
 **Result:** all six bases pass. CS 436 pages, GEOL 75, STAT 47, MGMT 25, Trading 9, General 5.
@@ -670,7 +670,7 @@ Five of the eight new checks produced mostly or entirely false positives, and th
 
 `tools/kb_lint.py` now:
 - **skips** checks 11, 12 and 19 on bases that lack a count line, a `courses/` directory, or a `raw/` directory, printing `skip` rather than `FAIL` or crashing
-- treats root-level `index.md` / `log.md` / `CLAUDE.md` as valid `[[wiki-link]]` targets, which removes the `[[index]]` false positive in Trading and General
+- treats root-level `index.md` / `log.md` / `AGENTS.md` as valid `[[wiki-link]]` targets, which removes the `[[index]]` false positive in Trading and General
 - documents all seven false-positive classes in its header comment
 
 **Result: all six knowledge bases pass all 20 checks.** CS 391 pages, GEOL 75, STAT 47, MGMT 25, Trading 9, General 5.
@@ -784,7 +784,7 @@ Run after the CSCE 465 Lecture 3 / 3a ingests, on the user's request. The 17-che
 
 **Frontmatter provenance drift (3 files, fixed).** The overview's `sources:` list had not been updated since 2026-08-25 and was missing 12 slugs; it now lists all 97. The CSCE 420 course page's frontmatter listed 4 sources while its body (rebuilt 09-03) listed 12 — the 8 lecture slugs and the SOM notebook were added. The finance course page was missing both M13 slugs. A new content check (I) compares each course page's frontmatter against the source pages tagged with that course, so this cannot drift silently again.
 
-**Source pages not linking pages that cite them (25, fixed).** CLAUDE.md: *source pages should link to every algorithm/concept they cover.* A new bidirectional check (B) found 25 concept/algorithm pages citing a source in `sources:` whose source page never linked back. Two kinds:
+**Source pages not linking pages that cite them (25, fixed).** AGENTS.md: *source pages should link to every algorithm/concept they cover.* A new bidirectional check (B) found 25 concept/algorithm pages citing a source in `sources:` whose source page never linked back. Two kinds:
 - **4 spurious citations removed** — all mine, from the L3/L3a ingests, where I had added a source slug to a page's frontmatter after adding only a See Also link, not content (`cia-triad.md` and `computer-security.md` ← L3; `security-services.md` and `cryptography-taxonomy.md` ← L3a). `sources:` means *content came from here*, and a cross-link is not content.
 - **21 back-links added** to source pages' See Also sections where the citation was genuine. Two were striking: the *Lecture 18 — Recursive Backtracking* source page had never linked `[[Backtracking]]`, and *Lecture 27 — NP Verifiers* never linked `[[Vertex Cover]]` despite Vertex Cover citing it. The rest: Minimax and Local Search ← midterm practice; First-Order Logic and RL ← final practice; NN and RL ← 420 L1; CAPM and WACC ← M12/M13; Linear Models ← T02; Sigmoid ← T03 notes; Operating Systems ← 313 L2; and 7 from my own L3/L3a/HW1 source pages.
 
@@ -1012,7 +1012,7 @@ Audited every base in the workspace (CS, GEOL101, MGMT309, STAT212, First Tradin
 | CS | Declared count stale: 236 vs. 254 actual | Corrected to 254 (103 concepts, 49 algorithms, 1 data structure, 6 courses, 6 people, 88 sources, 1 overview) |
 | CS | `raw/CSCE420_slide02_*.pdf` was never archived — the deck was ingested from the scratchpad only | Copied into `raw/` |
 | GEOL101 | `wiki/sources/module-6-sedimentary-rocks.md` missing the required `sources:` frontmatter field | Added `sources: []` |
-| General | `[[College CS Knowledge Base]]` in `2026-04-09-claude-ai-export.md` links to a different vault and cannot resolve | Changed to plain text "CS KB", matching the same file's own convention on the three adjacent lines |
+| General | `[[College CS Knowledge Base]]` in `2026-04-09-ai-chat-export.md` links to a different vault and cannot resolve | Changed to plain text "CS KB", matching the same file's own convention on the three adjacent lines |
 
 **Count discrepancy explained, not papered over.** The CS index read 236 while 254 files existed. The gap is not corruption: 18 are the Lecture 2 pages added today, and the earlier baseline of 236 was set correctly by a **CSCE 465 ingest on 2026-08-27** (a separate session — `csce465-lecture-01-course-introduction.md` and related pages). Modification-date histogram confirms three clean cohorts: April (original build), 2026-08-25 (CSCE 420/421), 2026-08-27 (CSCE 465), 2026-09-01 (today).
 
@@ -1477,7 +1477,7 @@ First KB-wide link audit (previous checks covered only newly-ingested pages). Fo
 
 ## [2026-04-09] setup | Vault initialized
 
-- Schema created: CLAUDE.md
+- Schema created: AGENTS.md
 - Files created: index.md, log.md, wiki/overview.md
 - Directories: raw/, raw/assets/, wiki/concepts/, wiki/algorithms/, wiki/data-structures/, wiki/courses/, wiki/people/, wiki/sources/
 - Notes: Vault created as sibling to First Trading Knowledge Base. PPTX files moved from wrong vault.

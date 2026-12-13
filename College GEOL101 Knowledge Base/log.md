@@ -70,7 +70,7 @@ This base is otherwise clean — 75 pages, all frontmatter valid, no broken link
   - **Module 3**: wiki/concepts/nonsilicate-minerals.md, mineral-physical-properties.md
   - **Module 4**: wiki/concepts/bowens-reaction-series.md, igneous-rock-textures.md, intrusive-igneous-structures.md
   - **Module 5**: wiki/concepts/pyroclastic-materials.md, lava-flows.md
-- **Also**: added all 12 to index.md (under existing concept categories) and to overview.md page list. Re-ran lint → 0 broken links and 0 orphans across the wiki (CLAUDE.md schema-template examples excluded).
+- **Also**: added all 12 to index.md (under existing concept categories) and to overview.md page list. Re-ran lint → 0 broken links and 0 orphans across the wiki (AGENTS.md schema-template examples excluded).
 
 ## [2026-06-22] INGEST | Module 11: Rivers and Streams
 - **Source**: GEOL101_Module11_RiversAndStreams.pdf (227 pages; pypdf count — system reported 214)
@@ -139,7 +139,7 @@ This base is otherwise clean — 75 pages, all frontmatter valid, no broken link
 - **Notes**: Covers geology definition, human population growth (exponential), uniformitarianism, scientific method, nebular theory/origin of Earth, Earth's layered structure (compositional and physical), rock cycle, ocean floor and continental surface features.
 
 ## [2026-05-31] INIT | Knowledge Base Created
-- Created CLAUDE.md, index.md, log.md, wiki/overview.md
+- Created AGENTS.md, index.md, log.md, wiki/overview.md
 - Created wiki/courses/geol101.md
 - Created wiki/people/brandi-lenz.md
-- Total pages at initialization: 18 (5 sources + 9 concepts + 1 overview + 1 course + 1 person + index + log + CLAUDE.md)
+- Total pages at initialization: 18 (5 sources + 9 concepts + 1 overview + 1 course + 1 person + index + log + AGENTS.md)

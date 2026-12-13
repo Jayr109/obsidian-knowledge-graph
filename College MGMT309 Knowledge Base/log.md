@@ -6,7 +6,7 @@ Append-only. Newest entries first.
 
 ## [2026-08-26] ingest | Base created + Chapter 1 — Understanding the Manager's Job (42 slides)
 
-**Knowledge base created.** `College MGMT309 Knowledge Base` scaffolded with `CLAUDE.md`, `index.md`, `log.md`, `raw/` (+ `assets/`), and `wiki/` with `concepts/`, `frameworks/`, `courses/`, `people/`, `sources/`.
+**Knowledge base created.** `College MGMT309 Knowledge Base` scaffolded with `AGENTS.md`, `index.md`, `log.md`, `raw/` (+ `assets/`), and `wiki/` with `concepts/`, `frameworks/`, `courses/`, `people/`, `sources/`.
 
 Placement was confirmed with the student rather than assumed: precedent in this workspace was split — GEOL 101 and STAT 212 each have their own base, while Corporate Finance and Valuation (also non-CS) sits inside the CS base. The student chose a **separate MGMT309 base**, matching the GEOL/STAT pattern.
 

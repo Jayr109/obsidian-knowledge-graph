@@ -1,8 +1,8 @@
 ---
 title: "Prompt Engineering"
 type: concept
-tags: [ai, prompting, llm, claude, gpt]
-sources: [2026-04-09-claude-ai-export]
+tags: [ai, prompting, llm]
+sources: [2026-04-09-ai-chat-export]
 domain: technology
 updated: 2026-04-09
 ---
@@ -38,8 +38,8 @@ LLM outputs are drafts. The workflow is: generate → evaluate → give specific
 
 ## LLM Memory Note
 
-Most LLMs, including Claude, have no persistent memory across sessions by default. All context must be re-supplied in each new conversation. For ongoing work, maintain a context document (like a `CLAUDE.md`) that the model reads at session start.
+Most LLMs have no persistent memory across sessions by default. All context must be re-supplied in each new conversation. For ongoing work, maintain a context document (like an `AGENTS.md`) that the model reads at session start.
 
 ## See Also
-- [[Claude Prompting Guide]]
-- [[2026-04-09 Claude AI Export]]
+- [[LLM Prompting Guide]]
+- [[2026-04-09 AI Chat Export]]

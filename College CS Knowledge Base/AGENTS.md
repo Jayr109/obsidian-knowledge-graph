@@ -1,4 +1,4 @@
-# CLAUDE.md — LLM Wiki Agent Schema
+# AGENTS.md — LLM Wiki Agent Schema
 ## College CS Knowledge Base
 
 This file is the operating contract between the human (student/curator) and the LLM (wiki maintainer).
@@ -16,7 +16,7 @@ You are the wiki maintainer for a personal computer science knowledge base built
 
 ```
 /
-├── CLAUDE.md              ← This file. Agent schema and rules.
+├── AGENTS.md              ← This file. Agent schema and rules.
 ├── index.md               ← Master catalog of all wiki pages (update on every ingest)
 ├── log.md                 ← Append-only operation log (ingest, query, lint entries)
 ├── raw/                   ← Immutable source documents (slides, PDFs, notes). NEVER modify.
@@ -134,7 +134,7 @@ Check for: orphan pages, contradictions, missing concept pages, stale cross-refe
 
 ## Session Start Protocol
 
-1. Read this file (`CLAUDE.md`).
+1. Read this file (`AGENTS.md`).
 2. Read `index.md`.
 3. Read the last 5 entries in `log.md`.
 4. Greet the human with: page count, last ingest, suggested next actions.

@@ -4,13 +4,13 @@ An automated, LLM-maintained knowledge base. Course material and reference docum
 a cross-linked Obsidian wiki comes out — with every page carrying structured frontmatter,
 citations back to its sources, and `[[wiki-links]]` that render as a navigable graph.
 
-Maintained with Claude Code against a per-vault contract. Six independent vaults, 654
+Maintained by an AI agent against a per-vault contract. Six independent vaults, 654
 markdown pages.
 
 ## The idea
 
 Note-taking apps store what you wrote. This stores what you *learned*, in a form that stays
-consistent as it grows. Each vault is governed by a `CLAUDE.md` file — an explicit operating
+consistent as it grows. Each vault is governed by a `AGENTS.md` file — an explicit operating
 contract between the curator (me) and the LLM (the wiki maintainer) that fixes the directory
 layout, the page schema, the link conventions, and the three operations the agent may perform.
 
@@ -21,7 +21,7 @@ a different structure every session. With it, the vault converges instead of dri
 
 ```
 <Vault>/
-├── CLAUDE.md    Agent schema and rules — read at the start of every session
+├── AGENTS.md    Agent schema and rules — read at the start of every session
 ├── index.md     Master catalog of every page; updated on every ingest
 ├── log.md       Append-only operation log (ingest / query / lint)
 ├── raw/         Immutable source documents. Read-only, never edited. (not tracked — see below)
@@ -128,4 +128,4 @@ therefore clone with their generated notes intact but their source documents abs
 
 Open any vault folder as an Obsidian vault. The graph view renders the `[[wiki-link]]`
 structure. To extend a vault, drop a document in `raw/` and run an INGEST against its
-`CLAUDE.md` contract.
+`AGENTS.md` contract.

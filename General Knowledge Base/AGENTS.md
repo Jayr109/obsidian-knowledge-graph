@@ -1,4 +1,4 @@
-# CLAUDE.md — LLM Wiki Agent Schema
+# AGENTS.md — LLM Wiki Agent Schema
 ## General Knowledge Base
 
 This file is the operating contract between the human (curator) and the LLM (wiki maintainer).
@@ -16,7 +16,7 @@ You are the wiki maintainer for a personal general-purpose knowledge base. You d
 
 ```
 /
-├── CLAUDE.md              ← This file. Agent schema and rules.
+├── AGENTS.md              ← This file. Agent schema and rules.
 ├── index.md               ← Master catalog of all wiki pages (update on every ingest)
 ├── log.md                 ← Append-only operation log (ingest, query, lint entries)
 ├── cache.md               ← Rolling session cache: last 5 session summaries (~500 words each)
@@ -204,7 +204,7 @@ Entries are prepended (newest first) under a `## [YYYY-MM-DD] Session` header. W
 ## Session Start Protocol
 
 At the start of every new session:
-1. Read this file (`CLAUDE.md`).
+1. Read this file (`AGENTS.md`).
 2. Read `cache.md` for immediate context on recent sessions.
 3. Read `index.md` to orient yourself on current wiki contents.
 4. Read the last 5 entries in `log.md` to understand recent activity.

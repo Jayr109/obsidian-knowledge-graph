@@ -1,18 +1,18 @@
 ---
-title: "2026-04-09 Claude AI Export"
+title: "2026-04-09 AI Chat Export"
 type: source
-tags: [claude, ai, prompting, music, export]
-sources: [2026-04-09-claude-ai-export]
+tags: [ai, prompting, music, export]
+sources: [2026-04-09-ai-chat-export]
 domain: technology
 updated: 2026-04-09
 ---
 
-A personal Claude.ai data export containing account info, project descriptions, and six past conversations. Three files: `users.json`, `projects.json`, `conversations.json`.
+A personal AI chat data export containing account info, project descriptions, and six past conversations. Three files: `users.json`, `projects.json`, `conversations.json`.
 
 ## Contents
 
 ### Projects
-- **How to Use Claude** — Anthropic's starter project containing a comprehensive prompting guide (`Claude prompting guide.md`). Covers general prompting techniques, task-specific tips, and troubleshooting hallucinations.
+- **Prompting starter project** — the provider's starter project containing a comprehensive prompting guide (`prompting guide.md`). Covers general prompting techniques, task-specific tips, and troubleshooting hallucinations.
 - **DayTrading AI** — Personal project description for an ML-based futures trading bot (MES/MNQ). Moved to a standalone project folder; not a trading knowledge source.
 
 ### Conversations Ingested
@@ -26,7 +26,7 @@ A personal Claude.ai data export containing account info, project descriptions, 
 - Solving homework problem 1 — covered in CS KB
 
 ## Pages Created From This Source
-- [[Claude Prompting Guide]] — the guide document as a work
+- [[LLM Prompting Guide]] — the guide document as a work
 - [[Prompt Engineering]] — synthesized principles
 - [[Dark Cinematic House Music]] — music genre/curation page
 

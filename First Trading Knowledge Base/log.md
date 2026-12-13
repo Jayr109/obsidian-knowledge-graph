@@ -12,7 +12,7 @@ Parse recent entries: `grep "^## \[" log.md | head -10`
 - Notes: Three strategies ingested. 1H Wick Rejection is shared across both instruments. 15M ORB Retest is MNQ1-only. 7AM Zone + Session Levels is MES1-only. All use zone/retest logic; ORB and Failed Breakout are the two core underlying concepts.
 
 ## [2026-04-09] setup | Wiki initialized
-- Schema created: CLAUDE.md
+- Schema created: AGENTS.md
 - Files created: index.md, log.md, wiki/overview.md
 - Directories: raw/, raw/assets/, wiki/concepts/, wiki/strategies/, wiki/instruments/, wiki/people/, wiki/sources/
 - Notes: Fresh vault. Ready for first ingest.

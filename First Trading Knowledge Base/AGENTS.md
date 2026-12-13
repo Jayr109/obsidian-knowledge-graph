@@ -1,4 +1,4 @@
-# CLAUDE.md — LLM Wiki Agent Schema
+# AGENTS.md — LLM Wiki Agent Schema
 ## First Trading Knowledge Base
 
 This file is the operating contract between the human (curator) and the LLM (wiki maintainer).
@@ -16,7 +16,7 @@ You are the wiki maintainer for a personal trading knowledge base. You do NOT gi
 
 ```
 /
-├── CLAUDE.md              ← This file. Agent schema and rules.
+├── AGENTS.md              ← This file. Agent schema and rules.
 ├── index.md               ← Master catalog of all wiki pages (update on every ingest)
 ├── log.md                 ← Append-only operation log (ingest, query, lint entries)
 ├── raw/                   ← Immutable source documents. NEVER modify these.
@@ -164,7 +164,7 @@ Example:
 ## Session Start Protocol
 
 At the start of every new session:
-1. Read this file (`CLAUDE.md`).
+1. Read this file (`AGENTS.md`).
 2. Read `index.md` to orient yourself on current wiki contents.
 3. Read the last 5 entries in `log.md` to understand recent activity.
 4. Greet the human with a brief status: page count, last ingest, and suggested next actions.

@@ -50,4 +50,4 @@ Ingested `raw/1 - Simple Linear Regression.pdf` (44 slides). Created source page
 
 ## [2026-07-04] init | Knowledge base created
 
-Created `College STAT212 Knowledge Base` with schema in `CLAUDE.md`, empty `index.md`, `raw/` (drop sources here), and `wiki/` skeleton (concepts, derivations, theorems, methods, courses, people, sources). Ready for first ingest.
+Created `College STAT212 Knowledge Base` with schema in `AGENTS.md`, empty `index.md`, `raw/` (drop sources here), and `wiki/` skeleton (concepts, derivations, theorems, methods, courses, people, sources). Ready for first ingest.

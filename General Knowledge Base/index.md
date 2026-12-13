@@ -25,7 +25,7 @@ _none yet_
 _none yet_
 
 ## Works
-- [[Claude Prompting Guide]] — Anthropic's official guide on prompting techniques, task-specific tips, and hallucination reduction
+- [[LLM Prompting Guide]] — an AI model provider's official guide on prompting techniques, task-specific tips, and hallucination reduction
 
 ## Sources
-- [[2026-04-09 Claude AI Export]] — personal Claude.ai export; prompting guide + music conversation ingested
+- [[2026-04-09 AI Chat Export]] — personal AI chat export; prompting guide + music conversation ingested

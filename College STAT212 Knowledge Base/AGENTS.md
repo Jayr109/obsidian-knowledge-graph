@@ -1,4 +1,4 @@
-# CLAUDE.md — LLM Wiki Agent Schema
+# AGENTS.md — LLM Wiki Agent Schema
 ## College STAT212 Knowledge Base
 
 This file is the operating contract between the human (student/curator) and the LLM (wiki maintainer).
@@ -20,7 +20,7 @@ This is a mathematical-statistics / regression course. Expect content on: expect
 
 ```
 /
-├── CLAUDE.md              ← This file. Agent schema and rules.
+├── AGENTS.md              ← This file. Agent schema and rules.
 ├── index.md               ← Master catalog of all wiki pages (update on every ingest)
 ├── log.md                 ← Append-only operation log (ingest, query, lint entries)
 ├── raw/                   ← Immutable source documents (notes, slides, PDFs). NEVER modify.
@@ -182,7 +182,7 @@ Check for: orphan pages, contradictions, missing concept/theorem pages, stale cr
 
 ## Session Start Protocol
 
-1. Read this file (`CLAUDE.md`).
+1. Read this file (`AGENTS.md`).
 2. Read `index.md`.
 3. Read the last 5 entries in `log.md`.
 4. Greet the human with: page count, last ingest, suggested next actions.

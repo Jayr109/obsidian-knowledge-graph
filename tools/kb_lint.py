@@ -154,7 +154,7 @@ def main(base):
     logmd = os.path.join(base, 'log.md')
     titles = {M[f]['title']: f for f in files}
     # Root-level vault notes are legitimate link targets even though they live outside wiki/.
-    for extra in ('index', 'log', 'CLAUDE'):
+    for extra in ('index', 'log', 'AGENTS'):
         if os.path.exists(os.path.join(base, extra + '.md')):
             titles.setdefault(extra, os.path.join(base, extra + '.md'))
     lower = {t.lower() for t in titles}
