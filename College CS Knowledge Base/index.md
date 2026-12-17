@@ -1,7 +1,7 @@
 # Index
 
 Master catalog of all wiki pages. Updated on every ingest and after every filed query.
-**Current count:** 493 pages (242 concepts, 65 algorithms, 1 data structure, 6 courses, 6 people, 172 sources, 1 overview) | **Last updated:** 2026-11-16
+**Current count:** 501 pages (243 concepts, 65 algorithms, 1 data structure, 6 courses, 6 people, 179 sources, 1 overview) | **Last updated:** 2026-12-06
 
 ---
 
@@ -161,7 +161,8 @@ Master catalog of all wiki pages. Updated on every ingest and after every filed 
 - [[Transformers]] — self-attention over Q/K/V; parallelizable; the basis of LLMs
 - [[Long Short-Term Memory]] — input/forget/output gates; long-term retention in RNNs
 - [[Deep Reinforcement Learning]] — deep for perception, RL for action; value/policy/actor-critic/model-based
-- [[AI Ethics]] — bias, accountability, privacy, the future of work, regulation, developer responsibility
+- [[AI Ethics]] — bias, accountability, privacy and copyright, the future of work, environment, regulation, developer responsibility
+- [[AI Agents]] — the agent loop, instructions vs. runtime controls, skills, MCP, deployment shapes, evaluation, security
 
 ## Concepts — CSCE 421 (Machine Learning)
 - [[Linear Models]] — the linear signal wTx; linear in x gives the hyperplane, linear in w makes algorithms work
@@ -422,23 +423,28 @@ Master catalog of all wiki pages. Updated on every ingest and after every filed 
 - [[CSCE 420 Lecture 5 — Uncertainty and Probabilistic Reasoning]] — 67 slides; Bayes, belief networks, decision theory
 - [[CSCE 420 Lecture 6 — Machine Learning]] — 124 slides; decision trees, perceptrons, backprop, SOM, GAs
 - [[CSCE 420 Lecture 7 — Deep Learning]] — 84 slides; CNNs, DQN, LSTM, transformers, limitations
-- [[CSCE 420 Lecture 8 — AI Ethics]] — 20 slides; fairness, accountability, future of work, regulation
+- [[CSCE 420 Lecture 8 — AI Ethics]] — 38 slides (Nov 2026 revision); cases and safeguards for accountability, transparency, privacy, copyright, bias, work, deepfakes, environment, hiring; excluded from the Fall 2026 final
+- [[CSCE 420 Lecture 9 — AI Agents]] — 36 slides, new in Fall 2026; agent loop, coding agents, instructions vs. runtime controls, skills, MCP, OpenClaw, A* bug demo, evaluation; excluded from the Fall 2026 final
 - [[CSCE 420 Lecture 2 — Search and Game Playing]] — 138 slides; uninformed + informed search, CSP, minimax, alpha-beta, game AI history
 - [[CSCE 420 Lecture 1 — Introduction to AI]] — what AI is, six foundational disciplines, full history, deep learning summary; 42 slides
 - [[CSCE 420 Midterm Practice]] — 10 problems: strong/weak AI, A* vs IDA*, annealing, CSP/LCV, expectimax, alpha-beta, inference engines, skolemization, unification, resolution
 - [[CSCE 420 Final Exam Practice]] — 10 problems: FOL resolution, situation calculus, belief networks, info gain, network expressiveness, spiral features, SOM, deep learning domains, DQN
 - [[CSCE 420 Midterm Review]] — MIDTERM ONLY: Canvas objectives list, scope (Deck 1 one question, Deck 2, Deck 3 through unification), cheat-sheet rules
-- [[CSCE 420 Final Review]] — FINAL ONLY: post-midterm material, not cumulative; SOM and AI Ethics excluded; one FOL theorem-proving question
+- [[CSCE 420 Final Review]] — FINAL ONLY: post-midterm material, not cumulative; Fall 2026 scope: Deck 3 from page 100 through Deck 7; Decks 8 and 9 excluded; SOM excluded in Spring only; one FOL theorem-proving question
 - [[CSCE 420 Homework 1 — Search]] — Fall 2026 HW1: DFS notebook + written search problems; asks and conventions only, no solutions
 - [[CSCE 420 Homework 2 — Game Playing, Logic]] — Fall 2026 HW2: minimax/alpha-beta notebook, resolution-rule truth table; 5 cuts (sheet corrected Sep 17 from 4)
-- [[CSCE 420 Homework 3 — FOL, Resolution Prover, Prolog]] — Fall 2026 HW3, no key yet: FOL resolution proof (Snoopy/Garfield), two-pointer prover with set-of-support, Prolog royal family; final scope
-- [[CSCE 420 Homework 4 — Probability, Learning, Deep Learning]] — Fall 2026 HW4, live: belief network joint, intercausal inference, information gain, perceptron and XOR, gradient descent, LeNet on MNIST; records errors in the sheet; final scope
+- [[CSCE 420 Homework 3 — FOL, Resolution Prover, Prolog]] — Fall 2026 HW3, key released: FOL resolution proof (Snoopy/Garfield), two-pointer prover with set-of-support, Prolog royal family; final scope
+- [[CSCE 420 Homework 3 Solutions — Fall 2026]] — instructor's released key: premise 6 as a universal, 16-clause refutation, prover counts 13/4/7/6, all nine Prolog answers
+- [[CSCE 420 Homework 4 — Probability, Learning, Deep Learning]] — Fall 2026 HW4, key released: belief network joint, intercausal inference, information gain, perceptron and XOR, gradient descent, LeNet on MNIST; records errors in the sheet; final scope
+- [[CSCE 420 Homework 4 Solutions — Fall 2026]] — instructor's released solution and rubric: joint 0.0000702, gains A 0.662 / C 0.090 / D 0.236, perceptron runs, XOR = AND(OR, NAND), dE/dw = w³ − 6.5w + 3, LeNet shapes; all re-verified
 - [[CSCE 420 Homework 1 Solutions — Fall 2026]] — instructor's released key: DFS/BFS/IDS traces, admissibility table, greedy 93 vs A* 44
 - [[CSCE 420 Homework 2 Solutions — Fall 2026]] — instructor's released key: the five alpha-beta cuts, resolution refutation, skolemization and unification tables
 - [[CSCE 420 Fall 2026 — 09-18 minmax.ipynb Walkthrough]] — 4-min in-class walkthrough of the HW2 minimax starter: three-case recursion, node type as parameter, printed call trace (midterm scope)
 - [[CSCE 420 Fall 2025 — Midterm Review Recording]] — 50-min Fall 2025 review class: scope, Prolog demo, Wumpus walkthrough (midterm scope)
 - [[CSCE 420 Fall 2025 — Whiteboard: Perceptron Decision Line]] — 14-min board derivation: threshold rule → line y = −(w1/w2)x + w0/w2; read output by comparing b to a′ (final scope)
 - [[CSCE 420 Demo — Rejection Method Animation]] — 37-s silent animation: uniform samples, accept x < 0.3, bars converge to 0.3/0.7 (Deck 5 background)
+
+- [[CSCE 489 Syllabus — AI Tools for Inference and Planning (Spring 2027)]] — follow-on course found in the CSCE 420 export (prereq CSCE 420): SAT, Prolog, SMT, planning, temporal and epistemic logic; not exam material
 
 ## Sources — CSCE 420 Spring 2026 Lecture Recordings
 - [[CSCE 420 Spring 2026 — 01-12 Syllabus, What Is Intelligence]] — midterm scope; deck slide01
@@ -495,6 +501,9 @@ Master catalog of all wiki pages. Updated on every ingest and after every filed 
 - [[CSCE 421 T10 — Attention, Transformers, and Large Language Models]] — Q/K/V, multi-head, LayerNorm, GPT/BERT/seq2seq, LoRA, prompting; 41 slides
 - [[CSCE 421 HW1 Solutions — Linear Models for Handwritten Digits]] — released key; cross-entropy gradient, sigmoid thresholds, softmax vs sigmoid equivalence; 4 pages
 - [[CSCE 421 HW2 Solutions — Loss Functions, Backpropagation, MLP]] — released key; worked LFD 7.8 backprop numbers, 661-parameter count; 3 pages
+- [[CSCE 421 HW3 Solutions — Convolution, ResNet, Batch Normalization]] — released key; conv params, ResNet projection shortcut (917,504), worked batch-norm problem; 2 pages
+- [[CSCE 421 HW4 Solutions — Language Models, Causal Masking, GPT]] — released key; n-gram count (V-1)V^(n-1), additive causal mask, teacher forcing; 2 pages
+- [[CSCE 421 Final Review]] — everything Ji has said about the final: promised topics, answer format, scope
 - [[CSCE 421 T11 — Principal Component Analysis and Autoencoders]] — orthogonal matrices, eigendecomposition, SVD, PCA both ways, PCA as a linear autoencoder; 32 slides
 - [[CSCE 421 T11 Notes — Principal Component Analysis and Autoencoders]] — typed note; uncentered-reconstruction derivation, gradient-descent-vs-PCA answer, 2 exercises; 8 pages
 - [[SOM Notebook — Self-Organizing Maps (2D Grid)]] — NumPy SOM on an n×n grid; BMU, Gaussian neighborhood, decay schedule; three input distributions

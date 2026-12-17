@@ -2,9 +2,9 @@
 title: "Batch Normalization"
 type: concept
 tags: [csce421, batch-normalization, layer-normalization, normalization, regularization, training, exam-final]
-sources: [csce421-t09-cnn]
+sources: [csce421-t09-cnn, csce421-hw3-solution]
 course: CSCE 421
-updated: 2026-10-20
+updated: 2026-11-18
 ---
 
 Batch normalization standardizes the activations entering a layer to zero mean and unit variance across the current minibatch, then lets the network rescale them with two learned parameters. [[CSCE 421]] introduces it in [[CSCE 421 T09 — Convolutional Neural Networks|T09]] with the line *"you want zero-mean unit-variance activations? just make them so."*
@@ -89,6 +89,16 @@ The hedged last point is explained by a pattern T09 states twice:
 > Examples: [[Dropout]], **Batch Normalization**, Data Augmentation, DropConnect
 
 Which minibatch an example lands in is random, so its normalized value is random too — the network cannot rely on any exact activation value. That is noise injection, the same mechanism dropout uses. **The train/test asymmetry is not a wart; it is the regularizer.**
+
+## Worked Example
+
+[[CSCE 421 HW3 Solutions — Convolution, ResNet, Batch Normalization|HW3 Q3]] carries a complete hand calculation — four samples, three features — and is the nearest thing to a model answer for the promised final-exam question. With $z_1 = [12,0,-5]$, $z_2 = z_3 = [14,10,5]$, $z_4 = [12,0,-5]$:
+
+$$\mu = [13,\,5,\,0], \qquad \sigma^2 = [1,\,25,\,25], \qquad \hat z_i \in \{-1,\,+1\} \text{ for every feature}$$
+
+Features on wildly different scales all land on exactly $\pm1$ after normalization. Then $\gamma = [1,1,1]$, $\beta = [0,-10,10]$ re-centres features 2 and 3 at $-10$ and $+10$.
+
+Two procedural points the example makes concrete: the statistics are **per feature across the batch**, and the variance divides by $m$, **not** $m-1$. The key's answers to the conceptual parts restate this page's central claim — *"batch size does not affect the testing result because the mean and variance used during testing are fixed and are calculated during training."*
 
 ## Layer Normalization
 

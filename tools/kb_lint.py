@@ -20,8 +20,11 @@ guards that prevent them must not be removed:
     ignores .vtt/.png/.json/.mp4 entirely. Do not reintroduce one.
   - A citation of a directory (or a glob under it) covers the files beneath it;
     pages cite a 38-file transcript folder once rather than enumerating it.
+  - A TAB inside a ``` code fence, or in a line's leading indentation, is
+    legitimate (pasted code). Check 28 skips both; only a TAB mid-line in
+    prose or math is the escape-eaten-LaTeX signature.
 
-Checks 1-20 and 24 fail the run. Checks 21, 22, 26 and 27 print `info` only, because
+Checks 1-20, 24 and 28 fail the run. Checks 21, 22, 26 and 27 print `info` only, because
 every version of them produced mostly false positives:
   - 21 stale-claim wording: most hits are accurate headings naming a real gap
   - 22 page length: the overview and big source pages legitimately exceed any limit
@@ -375,6 +378,45 @@ def main(base):
                        % (course, len(missing), len(pages), '/'.join(want_dirs),
                           key, missing[:4]))
     report('24 course frontmatter invariants', inv)
+
+    # ---- 28 control characters (escape-eaten LaTeX) ----------------------
+    # A page edited through a Python script whose string literals were not raw
+    # can have LaTeX commands silently turned into control bytes: \text, \times
+    # and \to become TAB+"ext", TAB+"imes", TAB+"o"; \beta becomes a backspace
+    # plus "eta"; \frac a form feed; \alpha a bell; \vec a vertical tab. Every
+    # other check passes such a page, because the damage sits inside math and
+    # still renders as plausible text. Found 2026-11-18: three instances in one
+    # CSCE 421 ingest, then an older one already committed to git on
+    # machine-learning-paradigms.md that had survived every earlier audit.
+    #
+    # FAILS the run. No control byte has a legitimate use in these pages, with
+    # two guarded exceptions: a TAB inside a ``` fence or in a line's leading
+    # indentation (pasted code), and a CR that is half of a CRLF line ending.
+    # Each hit names the LaTeX command it most likely was, so the fix is obvious.
+    # This code deliberately contains no backslash characters, for the same
+    # reason the rest of this file builds them with chr(92).
+    NL, CR, TAB = chr(10), chr(13), chr(9)
+    ESCAPE_LETTER = {0: '0', 7: 'a', 8: 'b', 9: 't', 11: 'v', 12: 'f', 13: 'r'}
+    ctrl = []
+    for f in files + [index, logmd]:
+        if not os.path.exists(f):
+            continue
+        inside = False
+        text = io.open(f, encoding='utf-8', newline='').read()
+        for n, ln in enumerate(text.split(NL), 1):
+            if ln.lstrip().startswith(FENCE):
+                inside = not inside
+            body = ln[:-1] if ln.endswith(CR) else ln
+            indent = len(body) - len(body.lstrip(' ' + TAB))
+            for k, ch in enumerate(body):
+                o = ord(ch)
+                if o >= 32 or (ch == TAB and (inside or k < indent)):
+                    continue
+                tail = re.match('[A-Za-z]*', body[k + 1:]).group(0)
+                guess = (BS + ESCAPE_LETTER[o] + tail) if o in ESCAPE_LETTER else '?'
+                ctrl.append('%s:%d ord=%d, likely %s -- %r'
+                            % (os.path.basename(f), n, o, guess, body[max(0, k - 20):k + 12]))
+    report('28 control characters (escape-eaten LaTeX)', ctrl)
 
     # ---- 26 raw/ files with no plausible source page -------------------
     # Token-overlap match, so a miss means "look at this", not "defect".

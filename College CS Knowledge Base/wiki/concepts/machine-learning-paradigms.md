@@ -41,7 +41,7 @@ The equation is the evidence. Every term on the right is either a weight ($\math
 
 | Paradigm | Mapping | Sub-types |
 |---|---|---|
-| **Supervised** | $x 	o y$ | *Classification* — $y$ discrete (binary or multi-class); *Regression* — $y$ continuous |
+| **Supervised** | $x \to y$ | *Classification* — $y$ discrete (binary or multi-class); *Regression* — $y$ continuous |
 | **Unsupervised** | $x$ | Clustering, density estimation |
 | **Reinforcement** | Sequential decision making | Noted as useful in training LLMs |
 

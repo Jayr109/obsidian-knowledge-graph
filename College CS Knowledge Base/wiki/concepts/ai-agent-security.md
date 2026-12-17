@@ -4,7 +4,7 @@ type: concept
 tags: [csce465, security, ai-agents, llm, trust-boundaries]
 sources: [csce465-hw1-build-and-threat-model-an-ai-agent]
 course: CSCE 465
-updated: 2026-09-03
+updated: 2026-11-28
 ---
 
 An **AI agent** is a loop that lets a language model drive real actions. [[CSCE 465]] treats it as a distinct class of security problem, and the reason is compact: **LLM reasoning + real execution surfaces**. The model's output no longer produces text for a human to evaluate — it directly drives actions on the host.
@@ -47,6 +47,7 @@ The connection back to first principles: the durable defenses are the old ones. 
 
 ## See Also
 
+- [[AI Agents]]
 - [[Prompt Injection]]
 - [[OpenClaw]]
 - [[CVE-2024-5565]]

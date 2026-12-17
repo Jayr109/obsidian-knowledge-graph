@@ -2,9 +2,9 @@
 title: "OpenClaw"
 type: concept
 tags: [csce465, security, ai-agents, openclaw, attack-surface]
-sources: [csce465-hw1-build-and-threat-model-an-ai-agent]
+sources: [csce465-hw1-build-and-threat-model-an-ai-agent, csce420-lecture-09-ai-agents]
 course: CSCE 465
-updated: 2026-09-03
+updated: 2026-11-28
 ---
 
 OpenClaw is the AI agent framework [[CSCE 465]] uses as the platform for all four homework assignments. The course's interest in it is that it *exposes the full stack from external input to host execution* — it is not a toy, so its trust boundaries are the real ones. Everything on this page is as presented in the HW1 briefing and the instructor's own paper; claims about the project's scale are the deck's, recorded as such.
@@ -68,8 +68,13 @@ Configuration gotchas the assignment calls out, kept because they are the differ
 - On a 6 GB VM use `qwen3.5:2b` with `num_ctx: 8192`.
 - If `openclaw onboard` is interrupted, wait ~5 minutes before retrying — a migration lock clears itself.
 
+## In CSCE 420
+
+[[CSCE 420 Lecture 9 — AI Agents]] presents OpenClaw from the builder's side rather than the attacker's: a **gateway** routing messaging channels (WhatsApp, Telegram, Signal, iMessage) to **sessions**, an agent runtime, and a **workspace**. Work can be triggered by a message, an event or a schedule, so recurring jobs run without continuous model inference. Configuration lives in `~/.openclaw/openclaw.json`, with `AGENTS.md`, `SOUL.md` (persona), `USER.md` and skills in the workspace. The deck lists four separate execution boundaries — tool policy, sandbox, credentials and records — and closes on the same point this page makes: written guidance does not enforce any of them.
+
 ## See Also
 
+- [[AI Agents]]
 - [[AI Agent Security]]
 - [[Prompt Injection]]
 - [[CVE-2024-5565]]

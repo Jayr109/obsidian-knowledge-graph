@@ -6,12 +6,12 @@ sources: []
 course: CSCE 420
 semester: Fall 2026
 exam: final
-updated: 2026-11-04
+updated: 2026-11-28
 ---
 
 Homework 3 of the user's **Fall 2026** section. 100 points, 3 problems — one written FOL resolution proof, one Python prover, one Prolog knowledge base. Archived as `raw/CSCE420_HW3_Fall2026.pdf` with the starter notebook `raw/CSCE420_HW3_Fall2026_resolution.ipynb` and its later replacement `raw/CSCE420_HW3_Fall2026_resolution-fixed.ipynb`.
 
-> **No key had been released as of the 2026-11-04 export, so this is treated as live.** The sheet gives no due date; check Canvas. This page records what is *asked* and the conventions the sheet fixes. It does not contain solutions — that is the student's own work. HW1 and HW2 are past due and their released keys are at [[CSCE 420 Homework 1 Solutions — Fall 2026]] and [[CSCE 420 Homework 2 Solutions — Fall 2026]].
+> **Past due; the instructor's key has been released.** This page records what is *asked* and the conventions the sheet fixes. The official answers are at [[CSCE 420 Homework 3 Solutions — Fall 2026]].
 
 > **Exam scope: `final`, not midterm.** The midterm stops at **unification**, Deck 3 slide 99 — see [[CSCE 420 Midterm Review]]. Everything here (FOL resolution proofs, the prover, Prolog) sits past that cutoff, and the final guarantees **one FOL theorem-proving question**. In Spring 2026 this assignment was walked through on 03-18, after that semester's midterm — see [[CSCE 420 Spring 2026 — 03-18 HW3 Walkthrough, Machine Learning Intro]].
 
@@ -40,7 +40,7 @@ Two translation patterns the sheet hands you:
 - *"Every cat loves all catnips"* → `∀x(Cat(x) → (∀y(Catnip(y) → Loves(x,y))))` — the nested-implication shape, which premises 1 and 2 both need.
 - *"There does not exist a black swan"* ≡ *"All swans are not black"*: `¬∃x(Swan(x) ∧ Black(x))` ≡ `∀x(Swan(x) → ¬Black(x))` — the pattern for premise 5, and for reading premise 6 correctly.
 
-Premise 6 is the one to read slowly: *does not like **all** things that can fly* negates a universal, so it yields an **existential** — something that flies which Garfield does not like — and skolemizes to a constant. Reference link given for general story→FOL translation: `cs.utexas.edu/users/novak/reso.html`.
+Premise 6 is the one to read slowly. **Correction (11-28):** this page previously said *does not like all things that can fly* should become an existential and skolemize to a constant. That was wrong for this assignment. The instructor's key reads it as **∀x (F(x) → ¬L(Garfield, x))** — Garfield likes nothing that flies — and under the existential reading the conclusion cannot be proved at all. See [[CSCE 420 Homework 3 Solutions — Fall 2026]]. Reference link given for general story→FOL translation: `cs.utexas.edu/users/novak/reso.html`.
 
 ## Problem 2 — Resolution Theorem Prover (Programming, 40 pts)
 
@@ -109,6 +109,7 @@ A later export replaced `resolution.ipynb` with `resolution-fixed.ipynb`, althou
 
 ## See Also
 
+- [[CSCE 420 Homework 3 Solutions — Fall 2026]]
 - [[CSCE 420 Homework 2 — Game Playing, Logic]]
 - [[CSCE 420 Spring 2026 — 03-18 HW3 Walkthrough, Machine Learning Intro]]
 - [[CSCE 420 Final Review]]

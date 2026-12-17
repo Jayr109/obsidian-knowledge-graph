@@ -3,6 +3,122 @@
 Append-only operation log. Newest entries first.
 Parse recent entries: `grep "^## \[" log.md | head -10`
 
+## [2026-12-06] update | CSCE 420 Fall 2026 final-exam scope confirmed
+
+The student pasted the official Fall 2026 scope statement: not cumulative; included slide03-logic (page 100 to the end) and slide04 to slide07; **slide08-ethics and slide09-agents excluded**. It does not repeat Spring's SOM exclusion.
+
+**Updated:** [[CSCE 420 Final Review]] (new Fall 2026 scope section, scope table, SOM notes, excluded list), [[CSCE 420 Lecture 8 — AI Ethics]] and [[CSCE 420 Lecture 9 — AI Agents]] (`exam: unconfirmed` to `excluded`), the [[CSCE 420]] scope table, and three index lines.
+
+---
+
+## [2026-12-06] ingest | CSCE 420 export #7 — HW4 solution and rubric (night before the final)
+
+Hash-diffed all 70 content files against `raw/`: 67 byte-identical; the only new course file is `CSCE420_HW4_Fall2026_solutions_rubric.pdf`. The three `course_images/` files are the same photo and banner skipped before. **No Fall 2026 final review is in the export**, and no session has captured one, so the final's scope is still the Spring 2026 statement with Decks 8 and 9 unconfirmed.
+
+**New page:** [[CSCE 420 Homework 4 Solutions — Fall 2026]], read in full including its three figure pages. Every number was recomputed and holds: P1's joint 0.00007021971, the three trees, gains A 0.661705 / C 0.090276 / D 0.236122, all nine perceptron weight sets (AND and OR zero mistakes, XOR 2 of 4), the XOR truth table, dE/dw = w³ − 6.5w + 3, and the LeNet shapes 28 → 24 → 12 → 8 → 4 → 400.
+
+**Updated:** the HW4 assignment page lost its "live assignment" note (due December 2) and links the key; the course page now says all four keys are released; [[CSCE 420 Final Review]] gained a section pointing to the two final-scope keys (HW3, HW4). Index recounted.
+
+---
+
+## [2026-12-05] query | CSCE 421 lecture slides and companion notes
+
+Reviewed the 11 decks and three companion notes for [[CSCE 421]], covering 361 source PDF pages. The T03 deck has 21 PDF pages because two consecutive pages carry the printed slide number 3. In [[CSCE 421 T10 - Attention, Transformers, and Large Language Models]], PDF page 20 uses two different vocabulary sizes in its n-gram example.
+
+## [2026-11-30] ingest | CSCE 421 final-exam review lecture, recorded live - 1 new page, 7 updated
+
+The student relayed Ji's final-review lecture in real time; each statement was written to the page as it arrived. Source: the student's live account of the lecture. No slide deck or recording.
+
+**Page created (1):** [[CSCE 421 Final Review]], following the [[CSCE 420 Final Review]] precedent (`type: source`, `exam: final`). It opens with an **at-a-glance table of all 16 themes** in the order Ji gave them, then a section per theme, then everything said about the final earlier in the semester.
+
+**What Ji said.** Scope is **only material after Exam 1 (HW3, HW4, HW5)**, not cumulative unless needed to understand a concept. Format is very similar to Exam 1: short written answers, **explain but don't prove**, **won't ask to derive anything** (said under PCA), mostly no calculator, about 15-20 minutes if well prepared, and a one-page front-and-back cheat sheet that may be typed. **The convolution layer is "the most important thing"**: given input maps, filter, padding and stride (default 1), find the output maps, output size, parameters, filters and biases, computing parameters for one output slice plus one bias per slice. Also named: max pooling (0 parameters), batch normalization, regularization, dropout, ResNet and residual connections, attention and transformers, self-attention, multi-head attention, transformer layers and their MLP, language models in the narrow sense, decoder transformers (causal LM and architecture), eigendecomposition ("not deriving, not too complicated calculations"), SVD and truncated SVD, and PCA.
+
+**Receptive field recorded as uncertain.** The student first reported it as a topic, then as "just conceptual", then as "wouldn't be on exam I don't think". Recorded as **probably not examined, unconfirmed**, with the material kept as background rather than deleted.
+
+**Pre-existing error corrected on three pages.** Pulling T09 slides 34-37 with block positions showed the stride-2 layer sits at the **top** of slide 36's stack: three 3x3 layers give 7 regardless of stride, and the stride shows its effect on slide 37, where a fourth layer reaches **11 rather than 9**. [[Convolution]], [[Convolutional Neural Networks]] and [[CSCE 421 T09 — Convolutional Neural Networks]] all said "adding stride 2 gives 7", which inverts the mechanism. Rewritten on all three.
+
+**Derived material is labelled as derived.** Some content the lecture named has no stated formula in the decks, so it was worked out and marked: the self-attention parameter count `D(2Dk + Dv)`, multi-head attention totalling `4D^2` for any number of heads when `Dv = D/H`, the transformer MLP written as `W2 ReLU(W1 z + b1) + b2`, the dropout test-time example (its slide equations are images), and the decoder pipeline (slide 26 is a diagram only).
+
+**Pages updated (7):** [[CSCE 421]] course page - the final-scope row added to the Exams table, and the T02/T03 slide flags moved from "unconfirmed" to "Exam 1, by the final's scope (inference)"; [[Convolution]]; [[Convolutional Neural Networks]]; [[CSCE 421 T09 — Convolutional Neural Networks]]; `index.md` with the count recomputed from disk; this log; memory.
+
+**HW5 is not yet in the base.** The eigendecomposition, SVD and PCA themes point to T11 as its deck (inference).
+
+## [2026-11-28] ingest | CSCE 420 export #6 — Deck 9, revised Deck 8, HW3 key, CSCE 489 syllabus
+
+Hash-diffed all 68 content files against `raw/`: 63 byte-identical, 5 new or changed. Canvas template assets and `course_images/` skipped as before (a photo of the instructor, its duplicate, and a banner).
+
+**Added to `raw/` (nothing overwritten):** `CSCE420_slide09_AI_Agents.pdf`; `CSCE420_slide08_AI_Ethics_rev2026-11.pdf`, beside the original 20-slide deck; `CSCE420_HW3_Fall2026_solutions.pdf`; `CSCE489_Spr27_AI_Tools_for_Inference_and_Planning_syllabus.pdf`.
+
+**New pages (4):** [[CSCE 420 Lecture 9 — AI Agents]], [[AI Agents]], [[CSCE 420 Homework 3 Solutions — Fall 2026]], [[CSCE 489 Syllabus — AI Tools for Inference and Planning (Spring 2027)]]. Both decks were read in full, including the image-only slides (Deck 8 slide 21 is a Harari post; slides 18 and 34 carry their content in screenshots).
+
+**Deck 8 rewritten for the revision.** 20 → 38 slides; all 19 original content slides survive, and the 19 new ones mostly pair an issue with a real case and a safeguard. The page and [[AI Ethics]] now cover the cases, the work-impact evidence, the new environmental section, and the late-2026 consciousness debate.
+
+**Exam scope changed to `unconfirmed` for Decks 8 and 9.** The "AI Ethics is excluded" statement comes from Spring 2026. Deck 8 was doubled for Fall 2026 and Deck 9 did not exist in Spring, so carrying "excluded" forward could hide final material. The final review, course page and index say so explicitly.
+
+**Correction to my own earlier work.** On 10-20 I wrote on the HW3 page that premise 6 ("Garfield does not like all things that can fly") should become an existential and skolemize to a constant. The key reads it as a universal, ∀x (F(x) → ¬L(Garfield, x)). A model search confirmed my reading makes the theorem **unprovable**: there is a consistent world where Garfield is a kid. Fixed on the HW3 page with a visible correction note.
+
+**Checks run against the key:** a simulation of the sheet's two-pointer set-of-support prover reproduced all four clause counts (default 13; Unicorn M failure 4, G success 7, H success 6), and all nine Prolog answers were recomputed from the key's own definitions.
+
+Also: [[A* Search]] gained the Deck 9 reopening bug; [[OpenClaw]] and [[Prompt Injection]] gained CSCE 420 sections; [[Large Language Models]] links the new concept; overview and course page now say nine decks. Index recounted from files.
+
+---
+
+## [2026-11-28] query | CSCE 420 HW4 requirements and Bayesian networks
+
+Updated [[CSCE 420 Homework 4 — Probability, Learning, Deep Learning]] with the Canvas deadline, pinned revision instructions, ZIP contents, and submission comments. Compared the Canvas walkthrough with the archived starter and located the joint-probability practice example in [[Bayesian Networks]].
+
+---
+
+## [2026-11-25] ingest | CSCE 421 HW4 solution key - 1 new page, 6 updated; slide error found in T10
+
+`HW4_Solution.pdf` confirmed as **CSCE 421** ("Assignment #4 Solutions", Fall 2026) - the base's two other HW4s are CSCE 420 and CSCE 411, and the hash matches neither. Archived as `raw/CSCE421_HW4_Solution.pdf`.
+
+**Page created (1):** [[CSCE 421 HW4 Solutions — Language Models, Causal Masking, GPT]].
+
+**Pages updated (6):** [[Transformers]] gained the worked additive causal mask, teacher forcing, the parallel-training / sequential-generation asymmetry, and target leakage; [[Large Language Models]] gained the general n-gram table size; [[CSCE 421 T10 — Attention, Transformers, and Large Language Models]] gained a note on a slide error (below); [[CSCE 421]] course page sources table; `index.md`; `wiki/overview.md`.
+
+**Verified independently.** Q1's count `(V-1)V^(n-1)` independent entries (and `V^n` total) brute-forced by enumeration for (V,n) = (2,2), (3,2), (3,3), (4,3) - exact match every time. Q2's 4x4 additive mask pushed through a softmax on random logits: upper triangle exactly zero, every row sums to 1.
+
+**Slide error found in T10 slide 20, via HW4 Q1.** The slide says "when |V| = 5k, need 50,000^3,000 conditional distributions." A 3,001-gram model has |V|^3000 contexts, so |V| = 5,000 gives 5,000^3000 (about 10^11097), not 50,000^3000 (about 10^14097). Ruled out an extraction artifact before calling it an error: PyMuPDF span data shows `50,000` at the 10.9-point body size with `3,000` as an 8.0-point superscript, and `|V| = 5k` as plain body text, so the slide genuinely reads that way. The two pages quoting it ([[CSCE 421 T10 — Attention, Transformers, and Large Language Models]] and [[Large Language Models]]) keep the quote **verbatim** with a note directly after, rather than silently "correcting" a quotation. Marked as inference only: GPT-2's tokenizer has 50,257 tokens, so "5k" is the likelier typo. The slide's argument is unaffected either way.
+
+**Index count recomputed from disk, breakdown included.** 495 pages = 242 concepts + 65 algorithms + 1 data structure + 6 courses + 6 people + 174 sources + 1 overview; the script asserts the parts sum to the total before writing, so the stated count and its own breakdown cannot drift apart again.
+
+**Edit method.** Everything containing LaTeX went through the Edit and Write tools; the one scripted edit (frontmatter, index, course table) contained no LaTeX. Check 28 passes.
+
+## [2026-11-18] lint | Check 28 added - control characters (escape-eaten LaTeX)
+
+Added at the user's request, closing the blind spot found during the HW3 ingest below: a page edited through a Python script whose string literals were not raw can have LaTeX commands silently converted to control bytes (`\text`, `\times`, `\to` become a TAB; `\beta` a backspace; `\frac` a form feed; `\alpha` a bell; `\vec` a vertical tab), and every other check passes such a page because the damage sits inside math.
+
+**Behaviour.** Fails the run on any control byte in a wiki page, `index.md` or `log.md`. Two guarded exceptions, both recorded in the module's FALSE-POSITIVE HISTORY: a TAB inside a code fence or in a line's leading indentation (pasted code), and a CR that is half of a CRLF line ending. Each hit names the LaTeX command it most likely was, so the repair is obvious from the output alone.
+
+**Verified three ways.**
+
+- **Synthetic base** with one of each of the eight corruption types: 8 of 8 caught and correctly named, and **0 false positives** on a second page containing tab-indented code in a fence, a leading-TAB line, CRLF endings and real LaTeX.
+- **All six workspace bases pass** - CS, GEOL101, MGMT309, STAT212, Trading, General. STAT212's derivation pages are the densest LaTeX in the workspace, so they are the strongest available false-positive test.
+- **Regression against the real defect.** `machine-learning-paradigms.md` as committed in `3a3f63d` (2026-11-13) is flagged at line 44 as `\to` - the corruption that survived every audit before today.
+
+**Numbered 28, not 23 or 25.** Those gaps belong to checks deleted as noise; reusing the numbers would muddle that history. The check's own code contains no backslash characters, matching the file's existing `BS = chr(92)` convention - the module compiles clean with every warning promoted to an error.
+
+## [2026-11-18] ingest | CSCE 421 HW3 solution key (+ HW1/HW2 re-downloads, no-op) - 1 new page, 5 updated
+
+Three files supplied: `HW3_Solution.pdf`, `HW2_Solution (1).pdf`, `HW1_Solution (1).pdf`.
+
+**HW1 and HW2 were already ingested on 2026-10-20 and are byte-identical** to the copies in `raw/` (SHA-256 prefixes `e28e2ee92577f3f1` and `ece02855aaf59b6a` match). The `(1)` suffix is a browser re-download, not a revised key. Nothing archived, nothing changed.
+
+**HW3 confirmed as CSCE 421**, not CSCE 420 or 411 - both of which already have an HW3 in `raw/`. The PDF header reads "CSCE 421: Machine Learning (Fall 2026)". Archived as `raw/CSCE421_HW3_Solution.pdf`.
+
+**Page created (1):** [[CSCE 421 HW3 Solutions - Convolution, ResNet, Batch Normalization]] (title uses an em dash).
+
+**Pages updated (5):** [[Batch Normalization]] gained a Worked Example section; [[CNN Architectures]] gained the projection-shortcut case under ResNet; [[CSCE 421]] course page (sources table, and the batch-norm row in the Exams table now points at the worked example); `index.md`; `wiki/overview.md`.
+
+**Exam relevance.** Q3 is a complete hand-worked batch-normalization problem. Batch norm is the topic Ji named on 2026-10-07 as a guaranteed final-exam question, so this is the closest thing in the course to a model answer. Linked from the batch-norm page and the course-page Exams table.
+
+**The key prints answers only - no question text.** Two things had to be reconstructed and are marked as such on the page. Q3's inputs `z1 = z4 = [12, 0, -5]`, `z2 = z3 = [14, 10, 5]` were recovered from the printed centered vectors, and `gamma = [1, 1, 1]`, `beta = [0, -10, 10]` from the printed outputs. Q1's input size is **genuinely ambiguous** from the key alone: two configurations give the 15x15 output (N=31, stride 2, no padding; or N=29, stride 2, pad 1). Left unresolved rather than guessed.
+
+**Verified independently.** Every printed number recomputed: Q1 `3x3x3x28 + 28 = 784`; Q2 `294912 + 589824 + 32768 = 917504`; Q3 mean `[13, 5, 0]`, variance `[1, 25, 25]`, normalized values all exactly plus or minus 1, and the reconstructed gamma/beta reproduce the key's final matrix exactly.
+
+**Defect found and fixed in my own edits: backslash escapes eaten by Python string handling.** The edit script for the batch-norm and CNN-architectures insertions used non-raw Python strings, so LaTeX commands beginning with a valid escape letter were silently converted to control characters: `\text` became TAB + `ext`, `\times` became TAB + `imes` (three times), `\to` became TAB + `o`, and `\beta` became a backspace byte + `eta`. Python's SyntaxWarnings were the only signal; the linter passes such pages because the corruption is inside math. All six repaired by byte-level replacement and every touched file swept to zero control characters. **A base-wide control-character sweep was then run to check whether earlier ingests left the same damage** - see the audit entry below.
+
 ## [2026-11-16] lint | Whole-KB check before and after the Lecture 12–14 ingest, all six bases
 
 `tools/kb_lint.py` was run on all six bases **before** touching anything and again after: every failing check passes on every base both times. Page counts recomputed from disk: CS **493** (467 + 26), GEOL 75, STAT 47, MGMT 25, Trading 9, General 5 — **654** in total.

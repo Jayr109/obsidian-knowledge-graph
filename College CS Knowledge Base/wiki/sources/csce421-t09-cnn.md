@@ -66,7 +66,7 @@ Slide 42 notes *"1x1 convolution layers make perfect sense"* — a `1x1x64` filt
 - **Translation equivariance** (24–30): *"process each window in the same way, apply the same weights regardless of the window location."* Slide 30 states the property as the output shift *"does not depend on x."*
 - **Parameter count** (31): the same figure drawn three ways — convolution `# params = 3`, locally connected `# params = 12` (*no weight-sharing*), fully connected `# params = 24` (*no weight-sharing*).
 - **Convolution as a linear transform** (32–33): `y = Wx` where *"W is sparse"* with *"local connection"* and shared sliding entries `w_-1, w_0, w_1`.
-- **Receptive field** (34–37): kernel 3 gives receptive field 3; stacking gives 5; adding stride 2 gives 7. *"Composing many conv layers can create a large receptive field."*
+- **Receptive field** (34–37): all kernels 3×3. One layer → 3 (slide 34); two → 5 (35); three, the top one with stride 2 → 7 (36); a fourth on top → **11** (37) — not 9, because the stride-2 layer doubles the growth of every layer above it. *"Composing many conv layers can create a large receptive field."* (Layer order read from the slide layout.)
 
 ### Pooling and FC (slides 43–45)
 

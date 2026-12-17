@@ -2,9 +2,9 @@
 title: "Prompt Injection"
 type: concept
 tags: [csce465, security, ai-agents, prompt-injection, llm]
-sources: [csce465-hw1-build-and-threat-model-an-ai-agent]
+sources: [csce465-hw1-build-and-threat-model-an-ai-agent, csce420-lecture-09-ai-agents]
 course: CSCE 465
-updated: 2026-09-03
+updated: 2026-11-28
 ---
 
 Prompt injection is the attack that arises when text an attacker controls reaches a language model's context and is acted on as an instruction. It is the central subject of [[CSCE 465]]'s first homework, and structurally it is a **provenance** failure, not a parsing failure: the model receives instructions and data concatenated into one undifferentiated string, and nothing in that string records where each part came from.
@@ -72,8 +72,13 @@ The nuance the assignment insists on: a vulnerability can have a classic root we
 
 The durable fix is never "filter the bad words." It is to **constrain the tool so that a permitted call cannot be repurposed** — have the model emit a restricted, validated structure that a trusted component interprets, rather than executable text. That is [[Security Design Principles|economy of mechanism and least privilege]] applied at the model boundary, and it is the same move as parameterized queries against SQL injection.
 
+## In CSCE 420
+
+[[CSCE 420 Lecture 9 — AI Agents]] lists the same untrusted inputs — web pages, files, messages, skills and other agents — with the example of a retrieved page telling the agent to upload local credentials. Its defences: least privilege, isolation between users and roles, approval for consequential actions, and audit with recovery. *"Written reminders alone do not enforce these boundaries."*
+
 ## See Also
 
+- [[AI Agents]]
 - [[AI Agent Security]]
 - [[OpenClaw]]
 - [[CVE-2024-5565]]

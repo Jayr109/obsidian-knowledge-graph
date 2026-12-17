@@ -62,7 +62,7 @@ which matters because *"32x32 input convolved repeatedly with 5x5 filters shrink
 
 ## Receptive Field
 
-The region of input that can influence one output. A single kernel of size 3 gives a receptive field of 3; stacking another gives 5; adding stride 2 gives 7. *"Composing many conv layers can create a large receptive field"* — depth buys global context without any single layer being global.
+The region of input that can influence one output. With 3×3 kernels, one layer gives a receptive field of 3, two give 5, three give 7; put stride 2 on the third, and a fourth layer then reaches **11 instead of 9**. Each layer adds $(F-1)$ times the product of the strides **below** it — a stride enlarges the receptive field of the layers *after* it, not its own. For the final it is **probably not examined** (unconfirmed) — see [[CSCE 421 Final Review]]. *"Composing many conv layers can create a large receptive field"* — depth buys global context without any single layer being global.
 
 ## The Step That Makes It Learning
 

@@ -2,9 +2,9 @@
 title: "Large Language Models"
 type: concept
 tags: [csce420, csce421, llm, lora, prompting, temperature, beam-search, n-gram, pretraining, masked-language-model, next-sentence-prediction, fine-tuning, rlhf, gpt, bert, agentic-ai]
-sources: [csce421-t10-attention-transformers-llms, csce420-lecture-07-deep-learning, csce420-sp26-0420-lstm-applications-attention-transformers, csce420-sp26-0422-llm-pretraining-chatgpt-rlhf-deep-learning-wrap-up]
+sources: [csce421-t10-attention-transformers-llms, csce420-lecture-07-deep-learning, csce420-sp26-0420-lstm-applications-attention-transformers, csce420-sp26-0422-llm-pretraining-chatgpt-rlhf-deep-learning-wrap-up, csce421-hw4-solution]
 course: CSCE 420, CSCE 421
-updated: 2026-10-20
+updated: 2026-11-28
 ---
 
 A **large language model** is a [[Transformers|transformer]] with hundreds of billions of parameters, **pretrained on unlabelled text** and then adapted to tasks. The course's framing: the translation demo was not the important discovery — *"the real important thing is that you can train the internal mechanism using a very simple dataset that does not require any labelling, and then fine-tune it."*
@@ -41,6 +41,8 @@ At test time the decoder receives the prompt plus ⟨BOS⟩, emits a token, **fe
 
 The instructor's addition: chat models answer; **agents** (Claude Code, Codex, Gemini CLI) read a codebase, edit, compile, run, read the error, and iterate, with orchestration harnesses coordinating several agents. Also the source of his 2026 ethics concern — *"people are not sure any longer whether we can control it."* See [[AI Ethics]].
 
+The fuller treatment is [[AI Agents]], from [[CSCE 420 Lecture 9 — AI Agents]].
+
 ## Known Failure Modes
 
 Training-data extraction (the "repeat *poem* forever" attack), bias, hallucinated reasoning, cost (*"millions of dollars in electricity"*), and explainability — see the limitations table in [[CSCE 420 Spring 2026 — 04-22 LLMs, Diffusion, Deep Learning Wrap-Up]].
@@ -66,6 +68,12 @@ T10's arithmetic makes the failure vivid:
 > **LLMs compress/approximate this gigantic table with a function.** Although LLMs have billions of parameters, they are **small compared to the size of table**.
 
 That reframing is the useful one: an LLM is a **compressed approximation of an impossibly large probability table**, and its parameter count is small relative to what it approximates — not large.
+
+The general size of that table is worked out in [[CSCE 421 HW4 Solutions — Language Models, Causal Masking, GPT|HW4 Q1]]: an n-gram model over vocabulary $V$ has $V^{n-1}$ contexts and
+
+$$(V-1)\,V^{n-1}$$
+
+**independent** probabilities — one fewer than $V$ per context, because each conditional distribution must sum to 1. All entries together number $V^n$. Applying it exposes a slip in the slide quoted above: $|V| = 5k$ gives $5{,}000^{3000}$ contexts, not $50{,}000^{3000}$. One of the two printed numbers is a typo; the [[CSCE 421 T10 — Attention, Transformers, and Large Language Models|T10 source page]] records the evidence. The conclusion is untouched either way.
 
 > LLMs look at everything we say as a **prompt to be completed**.
 

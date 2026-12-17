@@ -183,6 +183,8 @@ The slide's arithmetic, credited to R. Kambhampati:
 >
 > LLMs look at everything we say as a **prompt to be completed**.
 
+> **The slide's two numbers are inconsistent** (found 2026-11-25, while ingesting [[CSCE 421 HW4 Solutions — Language Models, Causal Masking, GPT|HW4]]). A 3,001-gram model conditions on 3,000 tokens, so it has $|V|^{3000}$ contexts — HW4 Q1 gives the general count $(V-1)V^{n-1}$. With $|V| = 5{,}000$ that is $5{,}000^{3000} \approx 10^{11097}$, not the $50{,}000^{3000} \approx 10^{14097}$ printed. The PDF's font sizes confirm the slide genuinely reads this way: `50,000` is full-size text with `3,000` set as an 8-point superscript, and `|V| = 5k` is plain text — not an extraction artifact. One number is a typo. *Inference, not stated anywhere:* GPT-2's tokenizer has 50,257 tokens, so $|V| \approx 50k$ with "5k" the typo is the likelier reading. The quote above is left verbatim. **The argument survives either way** — both figures dwarf any possible parameter count.
+
 ## Three Model Shapes (slide 21)
 
 | Shape | Input to output | Example |

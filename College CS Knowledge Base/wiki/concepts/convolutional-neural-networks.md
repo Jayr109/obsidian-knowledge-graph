@@ -86,7 +86,7 @@ T09's worked case — input $32\times32\times3$, ten $5\times5$ filters, stride 
 
 ## Receptive Field
 
-The region of input that can influence one output. Kernel 3 gives 3; stacking another gives 5; adding stride 2 gives 7. *"Composing many conv layers can create a large receptive field"* — depth buys global context without any single layer being global. This is the quantitative version of the hierarchy described in [[Deep Learning]].
+The region of input that can influence one output. With 3×3 kernels: one layer gives 3, two give 5, three give 7; with stride 2 on the third, a fourth layer reaches **11 instead of 9**, because each layer adds $(F-1)$ times the product of the strides below it. *"Composing many conv layers can create a large receptive field"* — depth buys global context without any single layer being global. This is the quantitative version of the hierarchy described in [[Deep Learning]].
 
 ## 1x1 Convolutions
 

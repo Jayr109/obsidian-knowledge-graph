@@ -2,9 +2,9 @@
 title: "Transformers"
 type: concept
 tags: [csce420, csce421, transformers, self-attention, llm, qkv, attention, layer-normalization, positional-encoding, gpt, bert]
-sources: [csce420-lecture-07-deep-learning, csce421-t10-attention-transformers-llms]
+sources: [csce420-lecture-07-deep-learning, csce421-t10-attention-transformers-llms, csce421-hw4-solution]
 course: CSCE 420, CSCE 421
-updated: 2026-10-20
+updated: 2026-11-25
 ---
 
 The Transformer (Vaswani et al., 2017 — *Attention is all you need*) replaced recurrence with **self-attention**. The deck's summary: transformers **surpass RNNs, and even infringe on CNN territory**, and Large Language Models such as ChatGPT are built on them.
@@ -100,6 +100,14 @@ Mechanics of attention itself — Q/K/V, the $\sqrt{D_k}$ scaling, multi-head �
 | **Encoder-Decoder** | sequence to sequence | translation | seq2seq |
 
 **Decoder (GPT).** Autoregressive: $p(x_n \mid x_1,\dots,x_{n-1})$ expressed by a transformer, with output projected to the vocabulary by $Y = \mathrm{Softmax}[\tilde{X}W^{(p)}]$ and trained with [[Cross-Entropy Loss]] at every position. Two mechanisms stop it from cheating — the input is **shifted right by one**, and **causal (masked) attention** zeroes every weight pointing at a later token before renormalizing.
+
+The mask is **additive**, applied to the logits before the softmax. For four tokens, worked in [[CSCE 421 HW4 Solutions — Language Models, Causal Masking, GPT|HW4 Q2]]:
+
+$$M = \begin{bmatrix} 0 & -\infty & -\infty & -\infty \\ 0 & 0 & -\infty & -\infty \\ 0 & 0 & 0 & -\infty \\ 0 & 0 & 0 & 0 \end{bmatrix}, \qquad \mathrm{Softmax}\!\left[\frac{QK^T}{\sqrt{D_k}} + M\right]$$
+
+Since $e^{-\infty} = 0$, every weight above the diagonal vanishes **and each row still sums to 1** — the zeroing and the renormalization happen in one step, which multiplying the softmax output by a 0/1 mask would not achieve.
+
+That mask is also why the decoder **trains in parallel but generates sequentially**. With **teacher forcing** the true previous tokens are already in the input, so every position's loss term in $-\sum_n \log p(x_n \mid x_{<n})$ comes out of a single forward pass. At generation time those tokens don't exist yet, so each must be produced before the next can be conditioned on it. Remove the mask and training suffers **target leakage**: a position can attend to the very token it is meant to predict, the training loss looks excellent, and generation fails.
 
 **Encoder (BERT).** *"Bidirectional encoder representations from transformers."* Roughly **15%** of tokens are replaced by `<mask>` and predicted; only the masked positions contribute to the loss. Being bidirectional, it needs no shifting or masking — and consequently **cannot generate sequences**.
 

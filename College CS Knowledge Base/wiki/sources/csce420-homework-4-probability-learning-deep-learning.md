@@ -6,12 +6,25 @@ sources: []
 course: CSCE 420
 semester: Fall 2026
 exam: final
-updated: 2026-11-04
+updated: 2026-12-06
 ---
 
-Homework 4 of the user's **Fall 2026** section, dated October 25, 2026. 100 points, 10 problems: 7 written and 3 programming. Archived as `raw/CSCE420_HW4_Fall2026.pdf` with the starter notebook `raw/CSCE420_HW4_Fall2026_ml.ipynb`. The sheet gives no due date, so check Canvas.
+The Fall 2026 handout is dated October 25, 2026. Its ten problems are worth 100 points, with seven written problems and three programming problems. The archived files are `raw/CSCE420_HW4_Fall2026.pdf` and `raw/CSCE420_HW4_Fall2026_ml.ipynb`.
 
-> **This is a live assignment.** This page records what is *asked*, the data the sheet supplies, and the errors in the sheet itself. It does not contain solutions.
+## Canvas submission instructions
+
+The **Homework 4** and **Homework #4 Explanation** screenshots supplied November 28 give a deadline of **Wednesday, December 2 at 11:59 p.m.** The upload window stays open through December 5 at 11:59 p.m.
+
+- Start with the notebook from **Files → Assignments → hw4** and use the provided code and data structures in Colab under your TAMU account. Canvas lists `hw4-26spring.pdf` and `hw4-26spring.ipynb`. The walkthrough shows the same information-gain functions and perceptron skeleton as the archived notebook. The screenshots alone do not establish that the complete files are identical. Canvas lists a 50% penalty on coding problems that omit the provided code.
+- Save and pin revisions as you work. Submit **at least three screenshots** from Revision history. In each screenshot, compare two pinned revisions at least **one hour apart**, turn **Show output** off, and scroll to a substantial code change. Insufficient screenshots carry a 10-point penalty.
+- Upload `hw4-rasmuson-jay.zip` containing `hw4-rasmuson-jay.pdf`, `hw4-rasmuson-jay.ipynb`, and the screenshots in `revisions-rasmuson-jay/`.
+- Download the submitted ZIP from Canvas, open it, and verify it contains the latest files. After verification, Canvas requires both statements below in **Grades → Homework 4 → Add Comments**. A missing submission comment carries a 10-point penalty.
+
+> I downloaded the zip file, checked, and confirm that the current zip file contains all the latest files.
+>
+> I certify that all the submitted work have been done individually by myself.
+
+> **Past due (December 2); the instructor's solution and rubric have been released.** This page records what was *asked*, the data the sheet supplied, and the errors in the sheet. The answers are at [[CSCE 420 Homework 4 Solutions — Fall 2026]].
 
 > **Exam scope: `final`.** Decks 5, 6 and 7 all fall after the midterm cutoff. See [[CSCE 420 Final Review]].
 
@@ -139,6 +152,7 @@ These were found while ingesting. None has been confirmed by the instructor, so 
 
 ## See Also
 
+- [[CSCE 420 Homework 4 Solutions — Fall 2026]]
 - [[CSCE 420 Homework 3 — FOL, Resolution Prover, Prolog]]
 - [[CSCE 420 Spring 2026 — 04-08 HW4 Walkthrough, Genetic Algorithms, Neuroevolution]]
 - [[CSCE 420 Spring 2026 — 03-16 Belief Network Inference]]

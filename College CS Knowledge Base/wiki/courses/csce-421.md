@@ -2,9 +2,9 @@
 title: "CSCE 421"
 type: course
 tags: [csce421, machine-learning, course, linear-models, neural-networks, loss-functions, cnn, transformers, llm, pca, unsupervised]
-sources: [csce421-t01-linear-regression, csce421-t02-logistic-regression, csce421-t03-softmax-regression, csce421-t03-softmax-regression-notes, csce421-t04-overfitting, csce421-t05-loss-functions, csce421-t05-loss-functions-notes, csce421-t06-multilayer-perceptron, csce421-t07-backpropagation-examples, csce421-t08-convolution, csce421-t09-cnn, csce421-t10-attention-transformers-llms, csce421-hw1-solution, csce421-hw2-solution, csce421-t11-pca-autoencoders, csce421-t11-pca-notes]
+sources: [csce421-t01-linear-regression, csce421-t02-logistic-regression, csce421-t03-softmax-regression, csce421-t03-softmax-regression-notes, csce421-t04-overfitting, csce421-t05-loss-functions, csce421-t05-loss-functions-notes, csce421-t06-multilayer-perceptron, csce421-t07-backpropagation-examples, csce421-t08-convolution, csce421-t09-cnn, csce421-t10-attention-transformers-llms, csce421-hw1-solution, csce421-hw2-solution, csce421-t11-pca-autoencoders, csce421-t11-pca-notes, csce421-hw3-solution, csce421-hw4-solution, csce421-final-review]
 course: CSCE 421
-updated: 2026-11-08
+updated: 2026-11-30
 ---
 
 CSCE 421 (Machine Learning) is Texas A&M's undergraduate machine learning course, taught by [[Shuiwang Ji]]. The lecture material is built on Abu-Mostafa, Magdon-Ismail & Lin's *Learning From Data*. The opening arc is deliberately linear — every model in the first three topics is a linear model, differing only in what the linear signal $s = \mathbf{w}^T\mathbf{x}$ is passed through and what error measure is minimized — and the later topics generalize outward from exactly that point.
@@ -86,6 +86,8 @@ See [[Machine Learning Paradigms]] for the supervised/unsupervised/reinforcement
 | [[CSCE 421 T10 — Attention, Transformers, and Large Language Models]] | 41 slides |
 | [[CSCE 421 HW1 Solutions — Linear Models for Handwritten Digits]] | 4 pages, released answer key |
 | [[CSCE 421 HW2 Solutions — Loss Functions, Backpropagation, MLP]] | 3 pages, released answer key |
+| [[CSCE 421 HW3 Solutions — Convolution, ResNet, Batch Normalization]] | 2 pages, released answer key; **worked batch-norm problem** |
+| [[CSCE 421 HW4 Solutions — Language Models, Causal Masking, GPT]] | 2 pages, released answer key; n-gram table size, worked causal mask |
 | [[CSCE 421 T11 — Principal Component Analysis and Autoencoders]] | 32 slides |
 | [[CSCE 421 T11 Notes — Principal Component Analysis and Autoencoders]] | 8-page typed note; carries two **exercises** and material the slides omit |
 
@@ -95,13 +97,16 @@ Decks are numbered by topic (T01, T02, ...), not by lecture date. Some ship a co
 
 ## Exams
 
+**Everything said about the final is collected on [[CSCE 421 Final Review]]**, including the final-review lecture of 2026-11-30.
+
 The course has **both a midterm and a final**, and Ji scopes topics to one or the other in lecture. Recorded so far:
 
 | Item | Exam | Source |
 |---|---|---|
-| **[[Batch Normalization]]** — a question is promised | **Final only**, explicitly not the midterm | stated in class 2026-10-07 |
-| T02 slide 9/30 "Predict Probabilities" | flagged as exam material; which exam **unconfirmed** | stated in class 2026-09-02 |
-| T03 slide 9/20 "A Neural Network View" | flagged as exam material; which exam **unconfirmed** | stated in class 2026-09-09 |
+| **[[Batch Normalization]]** — a question is promised | **Final only**, explicitly not the midterm | stated in class 2026-10-07; worked example in [[CSCE 421 HW3 Solutions — Convolution, ResNet, Batch Normalization\|HW3 Q3]] |
+| T02 slide 9/30 "Predict Probabilities" | flagged as exam material; pre-Exam-1, so **Exam 1** by the final's scope *(inference)* | stated in class 2026-09-02 |
+| T03 slide 9/20 "A Neural Network View" | flagged as exam material; pre-Exam-1, so **Exam 1** by the final's scope *(inference)* | stated in class 2026-09-09 |
+| **Final exam scope** | **only material after Exam 1** (HW3–HW5), not cumulative; 16 named themes led by the **convolution layer** | final-review lecture 2026-11-30 — see [[CSCE 421 Final Review]] |
 
 **Answer-format warning.** Ji said a question will ask you to *calculate* the cross-entropy loss and that **writing the formula alone earns zero credit** — the arithmetic must be carried through to a number.
 

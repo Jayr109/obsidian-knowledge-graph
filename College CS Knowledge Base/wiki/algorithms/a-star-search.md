@@ -2,9 +2,9 @@
 title: "A* Search"
 type: algorithm
 tags: [csce420, search, heuristics, optimality, best-first]
-sources: [csce420-midterm-practice, csce420-lecture-02-search-and-game-playing]
+sources: [csce420-midterm-practice, csce420-lecture-02-search-and-game-playing, csce420-lecture-09-ai-agents]
 course: CSCE 420
-updated: 2026-09-01
+updated: 2026-11-28
 ---
 
 A* is best-first search using $f(n) = g(n) + h(n)$: expand the frontier node whose estimated total path cost is smallest. With an admissible heuristic it is **complete and optimal**. Its fatal practical weakness is memory: it stores every generated node, so space is exponential.
@@ -95,6 +95,14 @@ Two options, both problematic, from the lecture's worked graph:
 2. **Visit of parent allowed** — paths through those nodes carry an inflated $g(n)$ and become non-optimal rather than wrong.
 
 See [[Repeated States]].
+
+## A Common Implementation Bug (Deck 9 demonstration)
+
+[[CSCE 420 Lecture 9 — AI Agents]] uses a real A* bug as its worked example. The faulty code **marked a node as discovered when it was first generated** and never let a cheaper route replace it. With h = 0 on a four-node graph — S to A costs 3, but S to B to A costs 2 — it returned S, A, G at cost 4 instead of S, B, A, G at cost 3.
+
+The fix: keep a best-known g per node, re-insert a node whenever a strictly cheaper route is found, and skip stale entries when they are popped. This **reopening** is also what keeps A* optimal under an **admissible but inconsistent** heuristic, where a node can be reached more cheaply after it was first expanded. With a consistent heuristic the first expansion is already optimal, which is why the textbook graph-search version can use a plain explored set.
+
+On seeded grids the demonstration's A* (Manhattan heuristic) matched [[Uniform-Cost Search]] on every path cost while expanding far fewer nodes — 62.83 vs 315.61 on average for 20×20 grids, and 168.56 vs 1,271.06 for 40×40.
 
 ## See Also
 

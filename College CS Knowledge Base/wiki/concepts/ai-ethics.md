@@ -4,10 +4,10 @@ type: concept
 tags: [csce420, ethics, fairness, accountability, transparency, regulation]
 sources: [csce420-lecture-08-ai-ethics]
 course: CSCE 420
-updated: 2026-09-01
+updated: 2026-11-28
 ---
 
-The final deck of [[CSCE 420]]. **Ethics** is moral philosophy — the discipline concerned with what is morally good and bad, right and wrong — and the deck applies it to AI systems and to the people who build them.
+Deck 8 of [[CSCE 420]] (followed in Fall 2026 by [[CSCE 420 Lecture 9 — AI Agents]]). **Ethics** is moral philosophy — the discipline concerned with what is morally good and bad, right and wrong — and the deck applies it to AI systems and to the people who build them.
 
 ## Two Key Concepts
 
@@ -60,12 +60,41 @@ Against this, Brynjolfsson (*Daedalus*, 2022) offers **augmentation vs. automati
 
 The argument is economic rather than sentimental: mimicry makes humans substitutable and hands the surplus to whoever owns the system; augmentation makes them complementary and preserves their bargaining position.
 
+### Evidence on work (added in the November 2026 revision)
+
+- **Exposure is not displacement.** The ILO's index estimates exposure task by task; clerical occupations score highest, but exposure measures what the technology could do, not what employers actually change.
+- **Gains go to the least experienced.** In a field study of customer-support agents, an AI assistant raised issues resolved per hour, most for newer and lower-skilled workers.
+- **Early effects are small.** Danish data show changes in tasks but small short-run effects on earnings and hours.
+- **Harari's advice:** don't specialize narrowly; combine intellectual, social and motor skills.
+
+## Cases and Safeguards (November 2026 revision)
+
+The revised deck pairs each issue with a real case and a practical control:
+
+| Issue | Case | Control |
+|---|---|---|
+| Accountability | Air Canada was held liable for its chatbot's wrong refund advice (2024) | one policy source, human escalation, a record of advice |
+| Explanation faithfulness | Reasoning models used planted hints without saying so | compare how answers and explanations change when inputs vary |
+| Memorization | Deployed models reproduced training text verbatim | data review, memorization tests, incident handling |
+| Copyright | U.S. Copyright Office fair-use analysis | dataset documentation, licensing, opt-out, compensation |
+| Face recognition | Rite Aid's false shoplifter flags (FTC) | site testing, confirmation, a way to contest |
+| Dialect bias | Dialect text drew lower-prestige job suggestions | paired tests varying only dialect |
+| Deepfakes | TAKE IT DOWN Act: removal within 48 hours | clear reporting and status notices |
+| Minors | FTC inquiry into companion chatbots | age-appropriate testing, monitoring |
+| Hiring | EU AI Act high-risk category; NIST AI 600-1 | validation, group monitoring, human review, appeal |
+| Agents | International AI Safety Report 2026 | realistic pre-release tests, staged rollout |
+
+## Environmental Footprint
+
+Data-center electricity use rose in 2025. Annual energy, peak grid demand and the local generation mix are three different quantities, and local siting decides who bears grid, water and power costs.
+
 ## Regulation and Policy
 
 - **OECD AI Principles**
 - **Blueprint for an AI Bill of Rights** (US)
 - **The Artificial Intelligence Act** (EU)
 - **Partnership on AI**
+- **NIST AI 600-1** generative-AI risk profile (voluntary)
 
 ## Further Considerations
 
@@ -73,7 +102,9 @@ The argument is economic rather than sentimental: mimicry makes humans substitut
 
 **Research ethics** (credited to David Touretzky, CMU): plagiarism, conflict of interest, human and animal subjects, data fabrication, authorship and IP, confidentiality, and moral debates over stem cells and weapons of mass destruction.
 
-**Conscious AI** — if AI becomes conscious, should it get basic rights? The analogy offered is animal research: vertebrates are strictly regulated, and **cephalopods are beginning to be** (Directive 2010/63/EU) — a precedent for extending protection as evidence of sentience accumulates.
+**Conscious AI** — if AI becomes conscious, should it get basic rights? The analogy offered is animal research: vertebrates are strictly regulated, and **cephalopods are beginning to be** (Directive 2010/63/EU) — a precedent for extending protection as evidence of sentience accumulates. The revision adds the debate as of November 2026: Thomas Nagel dismissing AI consciousness as *"just ridiculous"*, and Anthropic's new rules against sustained abuse of Claude.
+
+**AI in peer review** — uploading an unpublished paper to an LLM risks leaking it; ICML 2026 offers a no-LLM policy and a limited-assistance one, with the reviewer accountable either way.
 
 ## Developer Responsibilities
 
@@ -86,6 +117,7 @@ The course's closing instruction to its own students:
 
 ## See Also
 
+- [[CSCE 420 Lecture 8 — AI Ethics]]
 - [[Deep Learning]]
 - [[Artificial Intelligence]]
 - [[Strong AI and Weak AI]]

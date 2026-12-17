@@ -2,9 +2,9 @@
 title: "CNN Architectures"
 type: concept
 tags: [csce421, cnn, lenet, alexnet, vggnet, googlenet, resnet, inception, residual, imagenet]
-sources: [csce421-t09-cnn]
+sources: [csce421-t09-cnn, csce421-hw3-solution]
 course: CSCE 421
-updated: 2026-10-20
+updated: 2026-11-18
 ---
 
 The ImageNet-era architectures, as [[CSCE 421 T09 — Convolutional Neural Networks|T09]] presents them. The deck repeats one chart four separate times — the **ILSVRC winners** by depth — because that progression *is* the argument:
@@ -77,6 +77,10 @@ $$\text{output} = F(x) + x$$
 where $x$ arrives on an **identity** shortcut. If the optimal transformation for a block is "do nothing," the network only has to drive $F(x) \to 0$ — far easier than learning an identity through several nonlinear layers. The shortcut also lets gradient flow backward unattenuated, which addresses the vanishing-gradient problem from [[Activation Functions]] architecturally rather than by changing the nonlinearity.
 
 Depths of **34, 50, 101, or 152** layers for ImageNet; ResNet-50 and up use a *"bottleneck layer to improve efficiency (similar to GoogLeNet)."*
+
+### When the identity shortcut cannot be used
+
+$F(x) + x$ requires both terms to have the same shape. A block that changes channel count or downsamples breaks that, and the shortcut must become a **projection** — a $1\times1$ convolution with stride matching the main path. [[CSCE 421 HW3 Solutions — Convolution, ResNet, Batch Normalization|HW3 Q2]] works one: a $128 \to 256$-channel block with stride 2 needs **256 filters of size $1\times1\times128$, stride 2** on the skip path, costing $32{,}768$ parameters against $917{,}504$ for the whole block. Cheap, but no longer parameter-free — which is part of why the identity is preferred wherever shapes allow it.
 
 ## Identity Mappings (He et al., ECCV 2016)
 
